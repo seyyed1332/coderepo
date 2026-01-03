@@ -1,0 +1,14 @@
+{
+  "panel_base_url": "https://application.kazemi.blog",
+  "panel_base_urls": [
+    "https://application.kazemi.blog",
+    "https://panel-backup-1.example.com"
+  ],
+  "backup_urls": [
+    ""
+  ],
+  "fallback_urls": [
+    ""
+  ],
+  "updated_at": "2026-01-05T12:00:00Z"
+}
